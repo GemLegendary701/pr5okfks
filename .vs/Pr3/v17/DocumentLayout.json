@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\boris\\Desktop\\\u043E\u043A\u043F\u043E\u043D\\Pr3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC371E34-2385-4DC2-BE47-D2878BF02ACE}|Pr3\\Pr3.csproj|c:\\users\\boris\\desktop\\\u043E\u043A\u043F\u043E\u043D\\pr3\\pr3\\seleniumtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC371E34-2385-4DC2-BE47-D2878BF02ACE}|Pr3\\Pr3.csproj|solutionrelative:pr3\\seleniumtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 139,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeleniumTest.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\\u043E\u043A\u043F\u043E\u043D\\Pr3\\Pr3\\SeleniumTest.cs",
+              "RelativeDocumentMoniker": "Pr3\\SeleniumTest.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\\u043E\u043A\u043F\u043E\u043D\\Pr3\\Pr3\\SeleniumTest.cs",
+              "RelativeToolTip": "Pr3\\SeleniumTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:37:49.595Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
